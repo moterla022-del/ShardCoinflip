@@ -1,0 +1,37 @@
+# ShardCoinflip Configuration (Official ShardMarket Addon)
+# Requires ShardMarket to run. Full guide: plugins/ShardCoinflip/AI_GUIDE.md
+
+coinflip:
+  # Minimum and maximum Shard wager per flip
+  min-wager: 50
+  max-wager: 1000000
+  # Maximum active open coinflips per player at once
+  max-active-per-player: 1
+  # Percentage tax taken from total pot as a healthy Shard sink (0.0 = no tax, 5.0 = 5% tax)
+  tax-percent: 5.0
+  # Automatically expire & refund unaccepted coinflips after this many minutes
+  expire-minutes: 30
+  # Minimum total pot size to broadcast wins server-wide (0 = broadcast every win)
+  broadcast-min-pot: 500
+  # Enable smooth live spin animation GUI (both players watch live)
+  animation:
+    enabled: true
+    # Total ticks for the spin animation (~54 ticks = 2.7 seconds)
+    steps: 18
+
+gui:
+  lobby-title: "Shard Coinflip"
+  builder-title: "Create Coinflip"
+  animation-title: "Flipping Coin..."
+  border-pane: "GRAY_STAINED_GLASS_PANE"
+  filler-pane: "BLACK_STAINED_GLASS_PANE"
+
+# Built-in async Discord Webhook alerts for Shard Coinflips (with real player skin heads)
+discord:
+  enabled: false
+  webhook-url: ""
+  server-name: "ShardCoinflip"
+  # Minimum combined pot size to send a Discord embed (0 = every coinflip)
+  min-pot: 500
+  notify-on-create: false
+  notify-on-win: true
