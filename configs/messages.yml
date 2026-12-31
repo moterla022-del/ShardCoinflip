@@ -1,0 +1,40 @@
+# ShardCoinflip Messages (Kyori MiniMessage)
+# Hex colors downsample automatically to legacy Minecraft colors on 1.8.8 - 1.15.2.
+
+prefix: "<#FBBF24><bold>COINFLIP</bold> <#475569>» "
+
+general:
+  no-permission: "<prefix><#F43F5E>You don't have permission to use this command."
+  player-only: "<prefix><#F43F5E>Only players can run this command."
+  player-not-found: "<prefix><#F43F5E>Player <#F8FAFC><player> <#F43F5E>is not online."
+  invalid-number: "<prefix><#F43F5E>Please enter a valid number."
+  reloaded: "<prefix><#22C55E>Reloaded ShardCoinflip config and messages."
+
+coinflip:
+  wager-range: "<prefix><#F43F5E>Wager must be between <#F8FAFC><min> <#F43F5E>and <#F8FAFC><max> Shards<#F43F5E>."
+  insufficient-shards: "<prefix><#F43F5E>You need <#F8FAFC><missing> more Shards <#F43F5E>for that wager."
+  limit-reached: "<prefix><#F43F5E>You already have <#F8FAFC><max> <#F43F5E>active coinflip(s). Cancel one with <#FBBF24>/cf cancel<#F43F5E>."
+  created: "<prefix><#22C55E>Created a <#FBBF24><amount> Shard <#94A3B8>coinflip on <#F59E0B><side><#94A3B8>. Waiting for an opponent!"
+  created-broadcast: "<prefix><#F8FAFC><player> <#94A3B8>posted a <#FBBF24><amount> Shard <#94A3B8>coinflip (<#F59E0B><side><#94A3B8>). <hover:show_text:'<#22C55E>Click to open /cf'><click:run_command:'/cf'><#22C55E><underlined>[Join]</underlined></click></hover>"
+  cancelled: "<prefix><#F59E0B>Cancelled your coinflip and refunded <#FBBF24><amount> Shards<#94A3B8>."
+  none-to-cancel: "<prefix><#94A3B8>You don't have any active coinflips to cancel."
+  expired: "<prefix><#94A3B8>Your <#FBBF24><amount> Shard <#94A3B8>coinflip expired and was refunded."
+  cannot-join-own: "<prefix><#F59E0B>Right-click your own coinflip to cancel it."
+  already-taken: "<prefix><#F43F5E>Someone else already accepted that coinflip."
+  match-started: "<prefix><#F8FAFC><creator> <#94A3B8>vs <#F8FAFC><challenger> <#64748B>(<#FBBF24><pot> Shards<#64748B>) <#94A3B8>Flipping..."
+  won: "<prefix><#22C55E>You won <#FBBF24><payout> Shards <#94A3B8>against <#F8FAFC><opponent> <#64748B>(<#F59E0B><side><#64748B>)!"
+  lost: "<prefix><#F43F5E>You lost <#FBBF24><wager> Shards <#94A3B8>to <#F8FAFC><opponent> <#64748B>(<#F59E0B><side><#64748B>)."
+  won-offline: "<prefix><#22C55E>While you were away, you won <#FBBF24><payout> Shards <#94A3B8>against <#F8FAFC><opponent> <#64748B>(<#F59E0B><side><#64748B>)!"
+  lost-offline: "<prefix><#F43F5E>While you were away, you lost <#FBBF24><wager> Shards <#94A3B8>to <#F8FAFC><opponent> <#64748B>(<#F59E0B><side><#64748B>)."
+  win-broadcast: "<prefix><#F8FAFC><winner> <#94A3B8>beat <#F8FAFC><loser> <#94A3B8>in a <#FBBF24><payout> Shard <#94A3B8>coinflip (<#F59E0B><side><#94A3B8>)!"
+  broadcasts-on: "<prefix><#22C55E>Coinflip chat announcements are now <#F8FAFC>ON<#22C55E>."
+  broadcasts-off: "<prefix><#F59E0B>Coinflip chat announcements are now <#F8FAFC>OFF<#F59E0B>."
+  help:
+    - ""
+    - "<#FBBF24><bold>COINFLIP</bold> <#475569>» <#94A3B8>Commands"
+    - " <#F8FAFC><hover:show_text:'<#94A3B8>Click to open lobby'><click:run_command:'/cf'>/cf</click></hover> <#64748B>» <#94A3B8>Open the Coinflip lobby GUI"
+    - " <#F8FAFC><hover:show_text:'<#94A3B8>Click to open builder'><click:run_command:'/cf create'>/cf create [amount] [heads|tails]</click></hover> <#64748B>» <#94A3B8>Start a coinflip wager"
+    - " <#F8FAFC><hover:show_text:'<#94A3B8>Click to cancel'><click:run_command:'/cf cancel'>/cf cancel</click></hover> <#64748B>» <#94A3B8>Cancel your open coinflip & refund"
+    - " <#F8FAFC><hover:show_text:'<#94A3B8>Click to view stats'><click:run_command:'/cf stats'>/cf stats [player]</click></hover> <#64748B>» <#94A3B8>View wins, losses, profit & streak"
+    - " <#F8FAFC><hover:show_text:'<#94A3B8>Click to toggle'><click:run_command:'/cf toggle'>/cf toggle</click></hover> <#64748B>» <#94A3B8>Toggle coinflip chat announcements"
+    - ""
